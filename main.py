@@ -1,0 +1,28 @@
+print("===== KIOSK KHAI BÁO Y TẾ =====")
+patient_name = input("Nhập họ tên bệnh nhân: ")
+patient_id = input("Nhập mã bệnh nhân (Ví dụ: BN999): ")
+patient_age = int(input("Nhập tuổi bệnh nhân (Ví dụ: 25): "))
+body_temperature = float(input("Nhập nhiệt độ cơ thể (Ví dụ: 37.5): "))
+heart_rate = int(input("Nhập nhịp tim (Ví dụ: 80): "))
+body_weight = float(input("Nhập cân nặng (Ví dụ: 65.5): "))
+initial_symptom = input("Nhập triệu chứng ban đầu: ")
+
+
+print("\n===== PHIẾU KHÁM BỆNH =====")
+print("Mã bệnh nhân:", patient_id)
+print("Họ tên:", patient_name)
+print("Tuổi:", patient_age)
+print("Nhiệt độ:", body_temperature, "°C")
+print("Nhịp tim:", heart_rate, "BPM")
+print("Cân nặng:", body_weight, "kg")
+print("Triệu chứng:", initial_symptom)
+
+
+print("\n===== SYSTEM LOG =====")
+print("patient_name:", type(patient_name))
+print("patient_id:", type(patient_id))
+print("patient_age:", type(patient_age))
+print("body_temperature:", type(body_temperature))
+print("heart_rate:", type(heart_rate))
+print("body_weight:", type(body_weight))
+print("initial_symptom:", type(initial_symptom))
